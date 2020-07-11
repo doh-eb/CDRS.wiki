@@ -6,6 +6,6 @@ Your account needs to be activated before you can log in. Please contact the sys
 
 You can view/download the instructions from [here](https://drive.google.com/file/d/1J0Mty4ntcf3c6-9YSwSyT6JEEPLeiB0U/view)
 
-# I can't find <Facility Name> in the list. What should I do?
+# I can't find \<Facility Name\> in the list. What should I do?
 
-Put OTHERS-<Facility Name> in the field.
+Put OTHERS-\<Facility Name\> in the field.
