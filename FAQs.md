@@ -9,3 +9,7 @@ You can view/download the instructions from [here](https://drive.google.com/file
 # I can't find \<Facility Name\> in the list. What should I do?
 
 Put OTHERS-\<Facility Name\> in the field.
+
+# The patient is asymptomatic. What do I put as Date of Onset of Illness?
+
+Please leave the field blank if the patient is asymptomatic.
